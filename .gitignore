@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+secrets.toml
+installed_packages.txt
+*.backup
+*.before_title_fix
+backup_theme_*/
